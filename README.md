@@ -53,8 +53,11 @@ This project is an educational demonstration. Its toy encryption and decryption 
 
 ## 7. Future Scope
 
-- Explore different LWE parameters.
+- Explore different LWE parameters.``
 - Study lattice-based cryptographic constructions.
 - Learn about security and mathematical hardness assumptions.
 - Study standardized post-quantum cryptographic algorithms.
+- 
+## 8. Project Screenshot
 
+![LWE CryptoLab Interface](crypto%20lab.PNG)
